@@ -3,5 +3,6 @@
   "compilerOptions": {
     "noUnusedLocals": false,
     "noUnusedParameters": false
-  }
+  },
+  "include": ["test/**/*.ts", "spec/**/*.ts"]
 }
